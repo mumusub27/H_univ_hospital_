@@ -161,7 +161,7 @@ const doctors = [
          ],
        papers: [
           "The Effect of Obesity on Arterial Stiffness. Cardiometab Syndr Journal 2025;",
-          "Polymorphism in the Haelll single nucleotide polymorphism of the SLC2A1 gene and cardiovascular disease in the early type 2 diabetes mellitu. Diabetes & Vascular Disease Research {2024},
+          "Polymorphism in the Haelll single nucleotide polymorphism of the SLC2A1 gene and cardiovascular disease in the early type 2 diabetes mellitu. Diabetes & Vascular Disease Research {2024}",
        ],
     }
   ),
@@ -465,7 +465,7 @@ const doctors = [
         "H대학교병원 인턴",
         "H대학교병원 흉부외과 전공의",
         "H대학교병원 흉부외과 임상강사",
-        "미국 캘리포니아 G대학교 심장혈관센터 박사후 과정",
+        "미국 캘리포니아 G대학교 심장혈관센터 박사 후 과정",
         "H대학교병원 심장혈관흉부외과 임상조교수",
         "현 H대학교병원 심장혈관흉부외과 조교수",
         " ",
@@ -497,11 +497,13 @@ const doctors = [
         career: [
         "H대학교 의과대학 의학사",
         "H대학교 의과대학 의학석사",
-         "H대학교 의과대학 의학박사",
-         "H대학교병원 인턴",
-         "H대학교병원 내과 전공의",
-        "H대학교병원 내분비내과 임상강사",
-        "현 H대학교병원 내분비내과 임상조교수"
+        "H대학교 의과대학 의학박사",
+        "H대학교병원 인턴",
+        "H대학교병원 흉부외과 전공의",
+        "H대학교병원 심장혈관흉부외과 임상강사",
+        "현 H대학교병원 심장혈관흉부외과과 임상조교수",
+        " ",
+      
            ],
         reservable: false,
         specialNotes: ["외상환자 외래진료는 전화문의 바랍니다"],
@@ -521,7 +523,7 @@ const doctors = [
          photo: "../images/doctors/khb.jpg",
          career: [
            "H대학교 의과대학 의학사",
-           "H대학교병원 흉부외과 인턴"
+           "H대학교병원 심장혈관흉부외과 인턴"
          ],
         }
      ),
@@ -566,9 +568,21 @@ const doctors = [
       ],
        career: [
         "H대학교 의과대학 의학사",
+        "
+        "H대학교병원 인턴",
         "D대학교병원 전공의",
         "G대학교 사직병원 정형외과 전임의",
         "현 H대학교병원 정형외과 조교수"
+
+          "H대학교 의과대학 의학사",
+        "H대학교 의과대학 의학석사",
+        "H대학교 의과대학 의학박사",
+        "H대학교병원 인턴",
+        "H대학교병원 내과 전공의",
+        "H대학교병원 내분비내과 임상강사",
+        "현 H대학교병원 내분비내과 임상조교수"
+
+          
           ],
     }
   ),
