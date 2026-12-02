@@ -2207,4 +2207,127 @@ a.doctor-clinic:hover {
   }
 
 }
+
+
+/* ==========================================
+   의료진 상세 프로필
+   학력 / 경력 / 학회활동 구분
+   ========================================== */
+
+/* 전체 영역 */
+
+.doctor-career-sections {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ===== 항목별 가로 배치 ===== */
+
+.doctor-career-section {
+  display: grid;
+  grid-template-columns:
+    140px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  padding: 26px 12px;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+/* 첫 번째 항목 상단 여백 */
+
+.doctor-career-section:first-child {
+  padding-top: 8px;
+}
+
+/* 마지막 항목 하단 구분선 제거 */
+
+.doctor-career-section:last-child {
+  border-bottom: 0;
+}
+
+
+/* ===== 왼쪽 항목 제목 ===== */
+
+.doctor-career-heading {
+  margin: 0;
+  color: #800020;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.9;
+}
+
+
+/* ===== 오른쪽 상세 내용 ===== */
+
+.doctor-career-section .doctor-tab-list {
+  margin: 0;
+  padding-left: 20px;
+  color: #444;
+  font-size: 16px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.doctor-career-section .doctor-tab-list li {
+  margin-bottom: 8px;
+}
+
+.doctor-career-section .doctor-tab-list li:last-child {
+  margin-bottom: 0;
+}
+
+
+/* ==========================================
+   태블릿 세로 화면
+   ========================================== */
+
+@media (max-width: 900px) {
+
+  .doctor-career-section {
+    grid-template-columns:
+      100px minmax(0, 1fr);
+    gap: 16px;
+    padding: 22px 4px;
+  }
+
+  .doctor-career-heading {
+    font-size: 16px;
+  }
+
+  .doctor-career-section .doctor-tab-list {
+    font-size: 15px;
+  }
+
+}
+
+
+/* ==========================================
+   모바일 화면
+   제목과 내용을 세로로 배치
+   ========================================== */
+
+@media (max-width: 600px) {
+
+  .doctor-career-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 20px 0;
+  }
+
+  .doctor-career-heading {
+    font-size: 17px;
+  }
+
+  .doctor-career-section .doctor-tab-list {
+    font-size: 14px;
+    line-height: 1.8;
+    padding-left: 18px;
+  }
+
+  .doctor-career-section .doctor-tab-list li {
+    margin-bottom: 6px;
+  }
+
+}
     
