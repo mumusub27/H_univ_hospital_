@@ -561,6 +561,90 @@ function createDetailProfile(doctor) {
 
       tabContent.replaceChildren();
 
+      
+      /* ===== 학력 / 경력 / 학회활동 구분 출력 ===== */
+
+      if (key === "career") {
+
+        // 출력할 항목 및 데이터 지정
+        const sections = [
+          {
+            title: "학력",
+            items: doctor.education || []
+          },
+          {
+            title: "경력",
+            items: doctor.career || []
+          },
+          {
+            title: "학회활동",
+            items: doctor.societies || []
+          }
+        ];
+
+        const wrapper = el(
+          "div",
+          "doctor-career-sections"
+        );
+
+        sections.forEach(section => {
+
+          // 빈 문자열 및 공백만 있는 항목 제거
+          const items = section.items.filter(
+            item =>
+              typeof item === "string" &&
+              item.trim() !== ""
+          );
+
+          // 등록된 정보가 없는 항목은 표시하지 않음
+          if (!items.length) return;
+
+          // 항목별 영역 생성
+          const row = el(
+            "section",
+            "doctor-career-section"
+          );
+
+          // 왼쪽 항목명
+          const heading = el(
+            "h3",
+            "doctor-career-heading",
+            section.title
+          );
+
+          // 오른쪽 상세 내용
+          const list = el(
+            "ul",
+            "doctor-tab-list"
+          );
+
+          items.forEach(item => {
+            list.appendChild(
+              el("li", "", item)
+            );
+          });
+
+          row.append(heading, list);
+          wrapper.appendChild(row);
+
+        });
+
+        // 등록된 정보가 전혀 없는 경우
+        if (!wrapper.children.length) {
+          tabContent.appendChild(
+            el(
+              "p",
+              "doctor-tab-empty",
+              "등록된 정보가 없습니다."
+            )
+          );
+        } else {
+          tabContent.appendChild(wrapper);
+        }
+
+        return;
+      }
+       
       if (!entries.length) {
         tabContent.appendChild(
           el(
