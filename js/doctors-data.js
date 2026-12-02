@@ -494,7 +494,6 @@ const doctors = [
         "H대학교병원 흉부외과 전공의",
         "H대학교병원 흉부외과 임상강사",
         "미국 캘리포니아 G대학교 심장혈관센터 박사 후 과정",
-        "H대학교병원 심장혈관흉부외과 임상조교수",
         "현 H대학교병원 심장혈관흉부외과 조교수"
          ],
       societies: [
@@ -502,6 +501,12 @@ const doctors = [
         "대한심장학회 정회원",
         "국제심장판막학회 정회원"
       ],
+      papers: [
+         "Surgical outcome of postinfarction left ventricular free wall rupture. Tex Heart Inst J. 2024;51",
+         "",
+         "",
+      ],
+      news: []
      }
   ),
 
@@ -523,6 +528,7 @@ const doctors = [
     [0],
      {
         photo: "../images/doctors/awj.jpg",
+        
         education: [
         "H대학교 의과대학 의학사",
         "H대학교 의과대학 의학석사",
@@ -540,6 +546,13 @@ const doctors = [
         "대한심부전학회 정회원",
         "아시안 흉부심장혈관학회 정회원"
            ],
+        papers: [
+           "관상동맥 우회술 후 혈관조영술을 이용한 요골동맥의 개통률 분석. 대한흉부외과 학회지{2022}",
+           "Hemodynamic management during off-pump coronary artery bypass surgery: a narrative review of proper targets for safe execution and troubleshooting(2026),Korean journal of anesthesiology",
+           "Nationwide Trends in Coronary Artery Bypass Grafting in the Republic of Korea, 2005-2022: A Comparison with International Data(2025)"
+                ],
+        news: [],
+        
         reservable: false,
         specialNotes: ["외상환자 외래진료는 전화문의 바랍니다"],
            }
@@ -670,6 +683,7 @@ const doctors = [
     [],
     {
       photo: "../images/doctors/bdh.jpg",
+       
       education: [
         "S대학교 의과대학 의학사",
         "E대학교 의과대학 의학석사",
@@ -681,6 +695,11 @@ const doctors = [
         "E대학교 서산병원 마취통증의학과 전임의",
         "현 H대학교병원 마취통증의학과 조교수"
          ],
+       papers: [
+         "Cardiac surgeries without transfusion. Korean Journal of Anesthesiology 2021;",
+          ],
+       news: [],
+       
       reservable: false
     }
   ),
