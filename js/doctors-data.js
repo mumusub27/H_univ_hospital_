@@ -373,7 +373,7 @@ const doctors = [
 
   createDoctor(
     "hepatobiliary-surgery-02",
-    "이동욱",
+    "이됐동욱",
     "hepatobiliary-surgery",
     ["췌장암", "담도암", "췌담도 수술"],
     [1, 4],
@@ -494,6 +494,7 @@ const doctors = [
         "H대학교병원 흉부외과 전공의",
         "H대학교병원 흉부외과 임상강사",
         "미국 캘리포니아 G대학교 심장혈관센터 박사 후 과정",
+        "H대학교병원 심장혈관흉부외과 임상조교수",
         "현 H대학교병원 심장혈관흉부외과 조교수"
          ],
       societies: [
@@ -503,8 +504,8 @@ const doctors = [
       ],
       papers: [
          "Surgical outcome of postinfarction left ventricular free wall rupture. Tex Heart Inst J. 2024;51",
-         "",
-         "",
+         "National Midterm Outcomes of Transcatheter Aortic Valve Implantation vs Surgical Aortic Valve Replacement;2025",
+         "Recent Outcomes of Surgical Redo Aortic Valve Replacement in Prosthetic Valve Failure",
       ],
       news: []
      }
@@ -544,7 +545,7 @@ const doctors = [
         "대한심장혈관흉부외과학회 정회원",
         "대한관상동맥외과학회 정회원",
         "대한심부전학회 정회원",
-        "아시안 흉부심장혈관학회 정회원"
+        "아시아흉부심장혈관학회 정회원"
            ],
         papers: [
            "관상동맥 우회술 후 혈관조영술을 이용한 요골동맥의 개통률 분석. 대한흉부외과 학회지{2022}",
@@ -621,7 +622,7 @@ const doctors = [
         "H대학교병원 인턴",
         "D대학교병원 정형외과 전공의",
         "G대학교 사직병원 정형외과 전임의",
-        "현 H대학교병원 정형외과 조교수"    
+        "현 H대학교병원 정형외과 임상조교수"    
        ],
     }
   ),
