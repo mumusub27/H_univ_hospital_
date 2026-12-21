@@ -62,11 +62,13 @@ function createDoctor(
     reservable: true,
 
     // 기본 학력
-   education: [],
+   education: [
+     "H대학교 의과대학 의학사",
+     "H대학교 의과대학 의학석사"
+       ],
    
    // 기본 경력
    career: [
-     "H대학교 의과대학 의학사",
      "H대학교병원 전공의",
      "현 H대학교병원 교수"
    ],
@@ -132,15 +134,6 @@ const doctors = [
     }
   ),
 
-  createDoctor(
-    "infectious-03",
-    "이승현",
-    "infectious",
-    ["신우신염", "균혈증", "면역저하 환자의 감염"],
-    [2, 3],
-    [1, 4]
-  ),
-
 
   /* ===== 내분비내과 ===== */
 
@@ -190,11 +183,22 @@ const doctors = [
 
   createDoctor(
     "endocrinology-03",
-    "윤재호",
+    "여동욱",
     "endocrinology",
     ["뇌하수체 질환", "부신 질환", "내분비성 고혈압"],
     [0, 4],
-    [2, 3]
+    [2, 3],
+    {
+    position: "인턴",
+    hidden: true,
+    education: [
+      "H대학교 의과대학 의학사"
+      ],
+    career: [
+      "H대학교병원 내과 인턴"
+        ],
+    reservable: false
+    }
   ),
 
 
@@ -209,21 +213,33 @@ const doctors = [
     [3, 4],
     {
       clinics: [
-        { name: "위장관 질환 클리닉" }
+        { name: "위암 클리닉" }
       ]
     }
   ),
 
   createDoctor(
     "gastroenterology-02",
-    "서민정",
+    "이승호",
     "gastroenterology",
     ["염증성 장질환", "대장질환", "대장내시경"],
     [1, 3],
     [0, 2],
     {
-      clinics: [
-        { name: "염증성 장질환 클리닉" }
+      photo: "",
+      education: [
+       "H대학교 의과대학 의학사",
+       "H대학교 의과대학 의학석사"
+          ],
+      career: [
+       "H대학교병원 인턴",
+       "H대학교병원 내과 전공의",
+       "현 H대학교병원 소화기내과 임상강사"
+        ],
+      papers: [
+        "Increased bronchiectasis risk and related risk factors in inflammatory bowel disease: a 10-year Korean national cohort study {2022}",
+        "Optimal Diagnostic and Treatment Response Threshold of the Eosinophilic Esophagitis Endoscopic Reference Score: A Single-Center Study of 102 Patients With Eosinophilic Esophagitis {2021}"
+          ]
       ]
     }
   ),
@@ -373,11 +389,26 @@ const doctors = [
 
   createDoctor(
     "hepatobiliary-surgery-02",
-    "이됐동욱",
+    "김성진",
     "hepatobiliary-surgery",
     ["췌장암", "담도암", "췌담도 수술"],
     [1, 4],
-    [3]
+    [3],
+    {
+     education: [
+      "H대학교 의과대학 의학사",
+      "H대학교 의과대학 의학석사"
+        ],
+     career: [
+      "H대학교병원 인턴",
+      "H대학교병원 외과 전공의",
+      "H대학교병원 간담췌외과 전임의",
+      "현 H대학교병원 간담췌외과 임상강사"
+        ],
+     papers: [
+      "2021, Oncologic efficacy of the surgical treatment for oligometastasis of the pancreatic cancer after neoadjuvant chemotherapy"
+      ]
+    }
   ),
 
   createDoctor(
@@ -413,10 +444,12 @@ const doctors = [
         hidden: false,
         education: [
         "H대학교 의과대학 의학사",
-        "H대학교 의과대학 석사"],
+        "H대학교 의과대학 석사"
+            ],
         career: [
         "현 H대학교병원 대장항문외과 전임의"
-           ]
+           ],
+        reservable: false,
      }
   ),
 
@@ -472,6 +505,492 @@ const doctors = [
     }
   ),
 
+
+
+  /* ========================================
+     3. 진료과
+     ======================================== */
+
+
+  /* ===== 마취통증의학과 ===== */
+
+  createDoctor(
+    "anesthesiology-01",
+    "배동현",
+    "anesthesiology",
+    ["수술마취", "심폐마취", "중환자 관리"],
+    [],
+    [],
+    {
+      photo: "../images/doctors/bdh.jpg",
+       
+      education: [
+        "S대학교 의과대학 의학사",
+        "E대학교 의과대학 의학석사"
+           ],
+      career: [
+        "S대학교병원 인턴",
+        "E대학교 서산병원 마취통증의학과 전공의",
+        "E대학교 서산병원 마취통증의학과 전임의",
+        "현 H대학교병원 마취통증의학과 임상조교수"
+         ],
+      societies:[
+         "대한마취통증의학회 정회원",
+         "대한기도관리학회 정회원",
+         "대한심폐혈관마취학회 정회원"
+          ],
+       papers: [
+         "Cardiac surgeries without transfusion. Korean Journal of Anesthesiology 2021;",
+         "2025, Impact of frailty on in-hospital outcomes in nonagenarian ICU patients: a binational multicenter analysis of 8,220 cases, CRITICAL CARE",
+         "Alternatives to the P value: connotations of siginificance, KOREAN JOURNAL OF ANESTHESIOLOGY"
+          ],
+       news: [],
+       
+      reservable: false
+    }
+  ),
+
+  createDoctor(
+    "anesthesiology-02",
+    "박진형",
+    "anesthesiology",
+    ["통증의학", "부위마취"],
+    [0, 2],
+    [1, 4],
+    {
+      education: [
+        "G대학교 의과대학 의학사",
+        "G대학교 의과대학 의학석사"
+           ],
+      career: [
+        "G대학교 상동병원 인턴",
+        "G대학교 사직병원 마취통증의학과 전공의",
+        "G대학교 사직병원 마취통증의학과 전임의",
+        "현 H대학교병원 마취통증의학과 진료교수"
+         ],
+      societies:[
+         "대한마취통증의학회 정회원",
+         "대한부위마취학회 정회원"
+         ]
+    }
+  ),
+
+  createDoctor(
+    "anesthesiology-03",
+    "허준석",
+    "anesthesiology",
+    ["암성 통증", "복합부위통증증후군", "만성통증"],
+    [1, 3],
+    [2, 4],
+        {
+      clinics: [
+        { name: "통증 클리닉" }
+      ]
+    }
+  ),
+
+
+  /* ===== 병리과 ===== */
+
+  createDoctor(
+    "pathology-01",
+    "이선영",
+    "pathology",
+    ["뇌신경병리", "소화기병리", "분자병리"],
+    [],
+    [],
+    {
+      reservable: false
+    }
+  ),
+
+  createDoctor(
+    "pathology-02",
+    "정재원",
+    "pathology",
+    ["외과병리", "내분비병리", "소화기병리"],
+    [],
+    [],
+    {
+      reservable: false
+    }
+  ),
+
+  /* ===== 정형외과 ===== */
+
+  createDoctor(
+    "orthopedics-01",
+    "한승우",
+    "orthopedics",
+    ["척추질환", "척추관협착증", "척추외상"],
+    [0, 2],
+    [3],
+    {
+      clinics: [
+        { name: "척추 클리닉" }
+      ]
+    }
+  ),
+
+  createDoctor(
+    "orthopedics-02",
+    "서준영",
+    "orthopedics",
+    ["슬관절질환", "고관절질환", "인공관절수술"],
+    [1, 3],
+    [0, 4]
+  ),
+
+  createDoctor(
+    "orthopedics-03",
+    "추재현",
+    "orthopedics",
+    ["견관절질환", "스포츠 손상", "관절경 수술"],
+    [2, 4],
+    [1, 3],
+    {
+      photo: "../images/doctors/cjh.jpg",
+      clinics: [
+        { name: "스포츠의학 클리닉" }
+      ],
+       education: [
+        "H대학교 의과대학 의학사",
+        "D대학교 의과대학 의학석사"
+            ],
+       career:[
+        "H대학교병원 인턴",
+        "D대학교병원 정형외과 전공의",
+        "G대학교 사직병원 정형외과 전임의",
+        "현 H대학교병원 정형외과 임상조교수"    
+            ],
+       societies: [
+         "대한정형외과학회 정회원",
+         "대한슬관절학회 정회원"
+           ],
+       papers: [
+         "2025, Longitudinal correlation between X‐ray and MRI ﬁndings in medial compartment knee osteoarthritis: Insights into early cartilage loss and structural changes, KNEE SURGERY SPORTS TRAUMATOLOGY ARTHROSCOPY",
+         "Risk factors of recurrent periprosthetic joint infection of the knee after two-stage reimplantation, KNEE SURGERY AND RELATED RESEARCH",
+         "Long-term Outcomes of Anterior Cruciate Ligament Reconstruction Using Quadriceps Tendon–Patellar Bone Autograft. 9 (6), 23259671211017474, Orthopaedic Journal of Sports Medicine,"
+          ],
+    }
+  ),
+
+
+
+  /* ===== 산부인과 ===== */
+
+  createDoctor(
+    "obgyn-01",
+    "박병호",
+    "obgyn",
+    ["고위험 임신", "태아기형", "난임"],
+    [0, 2, 4],
+    [1],
+    {
+      photo: "../images/doctors/pbh.jpg",
+      clinics: [
+        { name: "태아정밀진단클리닉" }
+      ],
+      education: [
+        "L대학교 의과대학 의학사"
+        "H대학교 의과대학 의학석사",
+        "H대학교 의과대학 의학박사"
+        ],
+      career: [
+        "L대학교병원 인턴",
+        "H대학교병원 산부인과 전공의"
+        "H대학교병원 산부인과 임상강사",
+        "M Health Fairview Medical Center(Minnesota, USA) 난임 분과 단기연수",
+        "K대학교 수원병원 산부인과 진료교수",
+        "S대학교병원 산부인과 조교수",
+        "현 H대학교병원 산부인과 부교수"
+         ],
+      societies: [
+        "대한산부인과학회 정회원",
+        "대한모체태아의학회 정회원",
+        "대한산부인과초음파학회 정회원",
+        "대한가임력보존학회 정회원"
+         ],
+      papers: [
+        "Clinical efficacy of a novel method of fertility-preserving adenomyomectomy in infertile women with diffuse adenomyosis, Medicine (Baltimore){2024}",
+        "Abnormal Vaginal Flora in Cervical Incompetence Patients - the Impact of Escherichia coli, Reprod Sci",
+        "Effect of Sperm DNA Fragmentation on Embryo Quality in Normal Responder Women in In Vitro Fertilization and Intracytoplasmic Sperm Injection . Yonsei Medical Journal {2019}"
+        ],
+        
+      specialNotes: ["태아기형 등 정밀초음파 및 양수검사가 필요한 환자는 전화예약을 이용해 주시기 바랍니다."]
+    }
+  ),
+
+  createDoctor(
+    "obgyn-02",
+    "김도윤",
+    "obgyn",
+    ["난소암", "자궁암", "부인종양 수술"],
+    [1, 3],
+    [0, 4]
+  ),
+
+  createDoctor(
+    "obgyn-03",
+    "김하성",
+    "obgyn",
+    ["고위험임신", "조선(조기진통, 조기양막파수)", "임신중독증"],
+    [2, 4],
+    [1, 3],
+     {
+      photo: "../images/doctors/khs2.jpg",
+      clinics: [
+        { name: "태아정밀진단클리닉" }
+      ],
+      education: [
+        "H대학교 의과대학 의학사",
+        "H대학교 의과대학 의학석사"
+        "H대학교 의과대학 의학박사"
+            ],
+      career: [
+        "H대학교병원 인턴",
+        "H대학교병원 산부인과 전공의",
+        "H대학교병원 산부인과 임상강사",
+        "UC　San　Diego　health　Medical Center(CA,USA)　단기연수",
+        "H대학교병원 산부인과 조교수",
+         ],
+      societies: [
+        "대한산부인과학회 정회원",
+        "대한모체태아의학회 정회원",
+        "대한산부인과초음파학회 정회원"
+          ],
+      papers: [
+        "Obstetric and Neonatal Outcomes Following Immediate Delivery Versus Expectant Management in Pregnant Women With Preterm Premature Rupture of Membranes During the Late Preterm Period in Korea{2024}",
+        "The Development of an Ultrasound-Based Scoring System for the Prediction of Interstitial Pregnancy",
+        "A Huge Umbilical Vein Aneurysm: Case Report and a Brief Review of Literatures Describing Umbilical Vessel Aneurysm"
+          ],
+      }
+  ),
+
+
+  /* ===== 소아청소년과 ===== */
+
+  createDoctor(
+    "pediatrics-01",
+    "김지훈",
+    "pediatrics",
+    ["소아 성장장애", "성조숙증", "소아내분비질환"],
+    [0, 2, 4],
+    [1, 3],
+    {
+      clinics: [
+        { name: "성장발달 클리닉" }
+      ],
+      education: [
+        "H대학교 의과대학 의학사",
+        "H대학교 의학석사"
+        ],
+      career: []
+        "H대학교병원 소아청소년과 전공의",
+        "H대학교병원 소아내분비 전임의",
+        "현 H대학교병원 소아청소년과 교수"
+      ]
+    }
+  ),
+
+  createDoctor(
+    "pediatrics-02",
+    "임병욱",
+    "pediatrics",
+    ["소아신경", "뇌전증", "발달지연"],
+    [1, 3],
+    [0, 2, 4],
+    {
+      photo: "../images/doctors/lbw.jpg",
+      clinics: [
+        { name: "소아 뇌전증 클리닉" }
+         ],
+      education: [
+        "H대학교 의과대학 의학사",
+        "H대학교 의과대학 의학석사",
+        "H대학교 의과대학 의학박사"
+            ],
+      career : [
+        "H대학교병원 인턴",
+        "H대학교병원 소아청소년과 전공의",
+        "H대학교병원 소아청소년과 전임의",
+        "현 H대학교병원 소아청소년과 임상조교수"
+         ],
+      societies: [
+        "대한소아청소년과학회 정회원",
+        "대한소아신경학회 정회원",
+        "대한뇌전증학회 정회원"
+          ],
+      papers: [
+        "Characterization and Predictors of Headache-RelatedDisability among School Children: A Population-BasedStudy.",
+        "2019, A compound heterozygous mutation in the FMO3, Korean Journal of Pediatrics",
+        "A Case of Hemiparesis after Generalized Tonic-clonic Seizure with Influenza Infection. Korean Epilepsy Congress"
+          ],
+      ]
+    }
+  ),
+
+  createDoctor(
+    "pediatrics-03",
+    "김혜성",
+    "pediatrics",
+    ["소아심장질환", "선천성 심혈관 중재시술", "소아 희귀질환"],
+    [0, 4],
+    [2, 3],
+    {
+      photo: "../images/doctors/khs.jpg",
+      clinics: [
+        { name: "선천성 심장질환 클리닉" }
+      ],
+      education: [
+        "H대학교 의학사",
+        "H대학교 의과대학 의학석사",
+        "H대학교 의과대학 의학박사"
+        ],
+      career: [
+        "H대학교병원　인턴",
+        "H대학교병원 소아청소년과 전공의",
+        "H대학교병원 소아청소년과 임상강사",
+        "현 H대학교병원 소아청소년과 임상조교수"
+         ],
+      societies: [
+        "대한소아청소년과학회 정회원",
+        "대한소아심장학과 정회원"
+          ],
+      papers: [
+        "Predictive Scoring System for Spontaneous Closure of Infant Ventricular Septal Defect: The P-VSD Score{2025}",
+        "Myocardial Layers Specific Strain Analysis for the Acute Phase of Infant Kawasaki Disease",
+        "Impact of Flow Differentials According to Cardiac and Respiratory Cycles on Three Types of Fontan Operation.{2019}"
+          ],
+    }
+  ),
+
+  /* ===== 신경과 ===== */
+
+  createDoctor(
+    "neurology-01",
+    "박진우",
+    "neurology",
+     ["뇌졸중(중풍)", "뇌혈관질환", "어지럼증"],
+    [1, 3],
+    [0, 4],
+    {
+      clinics: [
+        { name: "어지럼증 클리닉" }
+      ]
+    }
+  ),
+
+  createDoctor(
+    "neurology-02",
+    "하영민",
+    "neurology",
+    ["두통", "수면장애", "뇌전증(간질)"],
+    [2, 4],
+    [1, 3],
+    {
+      clinics: [
+        { name: "두통 클리닉" }
+      ],
+      education: [
+       "H대학교 의과대학 의학사",
+       "H대학교 의과대학 의학석사",
+       "H대학교 의과대학 의학박사"
+        ],
+      career: [
+       "H대학교병원 인턴",
+       "H대학교병원 신경과 전공의",
+       "H대학교병원 신경과 임상강사",
+       "H대학교병원 신경과 임상조교수",
+       "현 H대학교병원 신경과 조교수"
+        ],
+      societies: [
+       "대한신경과학회",
+       "대한수면연구회",
+       "대한두통학회"
+        ],
+      papers: [
+       "2022, A Case of Seizure Like Movement During Rapid Eye Movement Sleep Diagnosed With Pseudo-Rapid Eye Movement Sleep Behavior Disorder Associated With Severe Obstructive Sleep Apnea, 19(3):164-167., Journal of Sleep Medicine",
+       "Improvement of motor evoked potentials during moyamoya bypass surgery correlated with MRI: a case report, Journal of Intraoperative Neurophysiology",
+       "Dizziness in Patients With Obstructive Sleep Apnea ;19(2):39-45., JSleepMed"
+          ]
+    }
+  ),
+
+
+  /* ===== 신경외과 ===== */
+
+  createDoctor(
+    "neurosurgery-01",
+    "서건창",
+    "neurosurgery",
+    ["뇌혈관질환","혈관내수술", "뇌출혈","두부외상"],
+    [0, 3],
+    [2],
+     {
+        photo: "../images/doctors/sgc.jpg",
+        education: [
+        "L대학교 의과대학 의학사",
+        "H대학교 의과대학 의학석사",
+        "H대학교 의과대학 의학박사"
+           ],
+        career: [
+        "H대학교병원 인턴",
+        "H대학교병원 신경외과 전공의",
+        "H대학교병원 신경외과 전임의",
+        "L대학교병원 신경외과 진료교수",
+        "K대학교 광주병원 신경외과 조교수",
+        "현 H대학교병원 신경외과 부교수"
+           ],
+        societies: [
+         "대한신경외과학회 정회원",
+         "대한뇌혈관외과학회 정회원",
+         "대한뇌혈관내수술학회 정회원",
+         "대한신경중재치료학회 정회원"
+            ],
+        papers: [
+         "The Fate of Partially Thrombosed Intracranial Aneurysms Treated with Endovascular Intervention, JOURNAL OF KOREAN NEUROSURGICAL SOCIETY,",
+         "Stent-assisted Coiling vs. Flow Diverter for Treating Blood Blister-like Aneurysms A Proportion Meta-analysis, CLINICAL NEURORADIOLOGY",
+         "2021, Follow-up outcomes of intracranial aneurysms treated using braided or laser-cut stents with closedcell design: a propensity score-matched case controlled comparison"
+            ],
+     }
+  ),
+
+  createDoctor(
+    "neurosurgery-02",
+    "안치홍",
+    "neurosurgery",
+    ["뇌종양", "뇌정위수술", "뇌혈관질환", "방사선수술"],
+    [1, 4],
+    [0, 3],
+    {
+        photo: "../images/doctors/.jpg",
+        education: [
+        "K대학교 의과대학 의학사",
+        "G대학교 의과대학 의학석사",
+        "H대학교 의과대학 의학박사"
+           ],
+        career: [
+        "K대학교 함평병원 인턴",
+        "K대학교 광주병원 신경외과 전공의",
+        "K대학교 광주병원 신경외과 전임의",
+        "G대학교 사직병원 신경외과 진료교수",
+        "H대학교 대전병원 신경외과 조교수",
+        "현 H대학교병원 신경외과 조교수"
+           ],
+        societies: [
+         "대한신경외과학회 정회원",
+         "대한뇌종양과학회 정회원",
+         "대한두개저외과학회 정회원",
+         "대한방사선수술학회 정회원"
+            ],
+        papers: [
+         "Suggestion of Follow-Up Period in Nonfunctioning Pituitary Incidentaloma Based on MRI Characteristics, Brain Tumor Research and Treatment",
+         "Stent-assisted Coiling vs. Flow Diverter for Treating Blood Blister-like Aneurysms A Proportion Meta-analysis, CLINICAL NEURORADIOLOGY",
+         "Seizures after spontaneous intracerebral hemorrhage, J Korean Neurosurg Soc"
+    }
+  ),
+  
 
   /* ===== 심장혈관흉부외과 ===== */
 
@@ -539,7 +1058,7 @@ const doctors = [
         "H대학교병원 인턴",
         "H대학교병원 흉부외과 전공의",
         "H대학교병원 심장혈관흉부외과 임상강사",
-        "현 H대학교병원 심장혈관흉부외과과 임상조교수"
+        "현 H대학교병원 심장혈관흉부외과 임상조교수"
            ],
         societies: [
         "대한심장혈관흉부외과학회 정회원",
@@ -559,8 +1078,32 @@ const doctors = [
            }
      ),
    
-    createDoctor(
+   createDoctor(
        "cardiac-surgery-04",
+       "박찬혁",
+       "cardiac-surgery",
+       [""],
+       [0],
+       [0],
+       {
+        position: "전임의",
+        hidden: false,
+        photo: "",
+        education: [
+          "H대학교 의과대학 의학사",
+          "H대학교 의과대학 의학석사"
+            ],
+        career:　[
+          "H대학교병원 인턴",
+          "H대학교병원 심장혈관흉부외과 전공의",
+          "현 H대학교병원 심장혈관흉부외과 전임의"
+            ],
+        reservable: false,
+       }
+      ),
+   
+    createDoctor(
+       "cardiac-surgery-05",
        "권혁빈",
        "cardiac-surgery",
        [""],
@@ -570,311 +1113,16 @@ const doctors = [
          position: "인턴",
          hidden: true,
          photo: "../images/doctors/khb.jpg",
+         education: [
+           "H대학교 의과대학 의학사"
+           ],
          career: [
-           "H대학교 의과대학 의학사",
            "H대학교병원 심장혈관흉부외과 인턴"
          ],
+         reservable: false,
         }
      ),
 
-
-  /* ===== 정형외과 ===== */
-
-  createDoctor(
-    "orthopedics-01",
-    "한승우",
-    "orthopedics",
-    ["척추질환", "척추관협착증", "척추외상"],
-    [0, 2],
-    [3],
-    {
-      clinics: [
-        { name: "척추 클리닉" }
-      ]
-    }
-  ),
-
-  createDoctor(
-    "orthopedics-02",
-    "서준영",
-    "orthopedics",
-    ["슬관절질환", "고관절질환", "인공관절수술"],
-    [1, 3],
-    [0, 4]
-  ),
-
-  createDoctor(
-    "orthopedics-03",
-    "추재현",
-    "orthopedics",
-    ["견관절질환", "스포츠 손상", "관절경 수술"],
-    [2, 4],
-    [1, 3],
-    {
-      photo: "../images/doctors/cjh.jpg",
-      clinics: [
-        { name: "스포츠의학 클리닉" }
-      ],
-       career: [
-        "H대학교 의과대학 의학사",
-        "D대학교 의과대학 의학석사",
-        "H대학교 의과대학 의학박사",
-        "H대학교병원 인턴",
-        "D대학교병원 정형외과 전공의",
-        "G대학교 사직병원 정형외과 전임의",
-        "현 H대학교병원 정형외과 임상조교수"    
-       ],
-    }
-  ),
-
-
-  /* ===== 신경외과 ===== */
-
-  createDoctor(
-    "neurosurgery-01",
-    "서건창",
-    "neurosurgery",
-    ["뇌동맥류", "뇌혈관질환", "뇌출혈"],
-    [0, 3],
-    [2],
-     {
-        photo: "../images/doctors/sgc.jpg",
-        education: [
-        "L대학교 의과대학 의학사",
-        "H대학교 의과대학 의학석사",
-        "H대학교 의과대학 의학박사",
-           ],
-        career: [
-        "H대학교병원 인턴",
-        "H대학교병원 신경외과 전공의",
-        "H대학교병원 신경외과 전임의",
-        "L대학교병원 신경외과 진료교수",
-        "K대학교 광주병원 신경외과 조교수",
-        "현 H대학교병원 신경외과 부교수"
-           ],
-        societies: [
-         "",
-       ],
-     }
-  ),
-
-  createDoctor(
-    "neurosurgery-02",
-    "류지환",
-    "neurosurgery",
-    ["뇌종양", "척추질환", "척추종양"],
-    [1, 4],
-    [0, 3]
-  ),
-
-
-  /* ========================================
-     3. 진료과
-     ======================================== */
-
-
-  /* ===== 마취통증의학과 ===== */
-
-  createDoctor(
-    "anesthesiology-01",
-    "배동현",
-    "anesthesiology",
-    ["수술마취", "심폐마취", "중환자 관리"],
-    [],
-    [],
-    {
-      photo: "../images/doctors/bdh.jpg",
-       
-      education: [
-        "S대학교 의과대학 의학사",
-        "E대학교 의과대학 의학석사",
-        "H대학교 의과대학 의학박사",
-           ],
-      career: [
-        "S대학교병원 인턴",
-        "E대학교 서산병원 마취통증의학과 전공의",
-        "E대학교 서산병원 마취통증의학과 전임의",
-        "현 H대학교병원 마취통증의학과 조교수"
-         ],
-       papers: [
-         "Cardiac surgeries without transfusion. Korean Journal of Anesthesiology 2021;",
-          ],
-       news: [],
-       
-      reservable: false
-    }
-  ),
-
-  createDoctor(
-    "anesthesiology-02",
-    "양서현",
-    "anesthesiology",
-    ["척추 수술 후 통증", "신경병증성 통증", "삼차신경통"],
-    [0, 2],
-    [1, 4],
-    {
-      clinics: [
-        { name: "통증 클리닉" }
-      ]
-    }
-  ),
-
-  createDoctor(
-    "anesthesiology-03",
-    "허준석",
-    "anesthesiology",
-    ["암성 통증", "복합부위통증증후군", "만성통증"],
-    [1, 3],
-    [2, 4]
-  ),
-
-
-  /* ===== 병리과 ===== */
-
-  createDoctor(
-    "pathology-01",
-    "이선영",
-    "pathology",
-    ["조직병리", "소화기병리", "종양병리"],
-    [],
-    [],
-    {
-      reservable: false
-    }
-  ),
-
-  createDoctor(
-    "pathology-02",
-    "정재원",
-    "pathology",
-    ["세포병리", "분자병리", "유방병리"],
-    [],
-    [],
-    {
-      reservable: false
-    }
-  ),
-
-
-  /* ===== 산부인과 ===== */
-
-  createDoctor(
-    "obgyn-01",
-    "박병호",
-    "obgyn",
-    ["고위험 임신", "산전관리", "태아의학"],
-    [0, 2, 4],
-    [1],
-    {
-      photo: "../images/doctors/pbh.jpg",
-      clinics: [
-        { name: "고위험 임신 클리닉" }
-      ],
-      career: [
-        "L대학교 의과대학 의학사",
-        "H대학교 의학박사",
-        "H대학교병원 산부인과 전임의",
-        "S대학교병원 산부인과 조교수",
-        "현 H대학교병원 산부인과 부교수"
-         ],
-    }
-  ),
-
-  createDoctor(
-    "obgyn-02",
-    "김도윤",
-    "obgyn",
-    ["난소암", "자궁암", "부인종양 수술"],
-    [1, 3],
-    [0, 4]
-  ),
-
-  createDoctor(
-    "obgyn-03",
-    "김하성",
-    "obgyn",
-    ["자궁근종", "자궁내막증", "생식내분비 및 불임"],
-    [2, 4],
-    [1, 3],
-     {
-      photo: "../images/doctors/khs2.jpg",
-      clinics: [
-        { name: "고위험 임신 클리닉" }
-      ],
-      career: [
-        "H대학교 의과대학 의학사",
-        "H대학교 의학박사",
-        "H대학교병원 산부인과 전임의",
-        "H대학교병원 산부인과 조교수",
-         ],
-      }
-  ),
-
-
-  /* ===== 소아청소년과 ===== */
-
-  createDoctor(
-    "pediatrics-01",
-    "김지훈",
-    "pediatrics",
-    ["소아 성장장애", "성조숙증", "소아내분비질환"],
-    [0, 2, 4],
-    [1, 3],
-    {
-      clinics: [
-        { name: "성장발달 클리닉" }
-      ],
-      career: [
-        "H대학교 의과대학 의학사",
-        "H대학교 의학석사",
-        "H대학교병원 소아청소년과 전공의",
-        "H대학교병원 소아내분비 전임의",
-        "현 H대학교병원 소아청소년과 교수"
-      ]
-    }
-  ),
-
-  createDoctor(
-    "pediatrics-02",
-    "임병욱",
-    "pediatrics",
-    ["소아 호흡기질환", "소아 알레르기", "소아 일반진료"],
-    [1, 3],
-    [0, 2, 4],
-    {
-      photo: "../images/doctors/lbw.jpg",
-      clinics: [
-        { name: "소아 알레르기 클리닉" }
-         ],
-      career: [
-        "H대학교 의과대학 의학사",
-        "H대학교 의학박사",
-        "H대학교병원 소아청소년과 전임의",
-        "현 H대학교병원 소아청소년과 조교수"
-      ]
-    }
-  ),
-
-  createDoctor(
-    "pediatrics-03",
-    "김혜성",
-    "pediatrics",
-    ["소아뇌전증", "발달지연", "소아 희귀질환"],
-    [0, 4],
-    [2, 3],
-    {
-      photo: "../images/doctors/khs.jpg",
-      clinics: [
-        { name: "소아신경 클리닉" }
-      ],
-      career: [
-        "H대학교 의과대학 의학사",
-        "H대학교 의학박사",
-        "H대학교병원 소아청소년과 전임의",
-        "현 H대학교병원 소아청소년과 조교수"
-         ]
-    }
-  ),
 
 
   /* ===== 응급의학과 ===== */
@@ -887,10 +1135,16 @@ const doctors = [
     [],
     [],
     {
+      position: "전임의",
+      hidden: false,
       photo: "../images/doctors/ljh2.jpg",
-      career: [
+      education: [
         "L대학교 의과대학 의학사",
-        "H대학교 의학박사",
+        "H대학교 의과대학 의학석사"
+        ],
+      career: [
+        "L대학교병원 인턴",
+        "H대학교병원 응급의학과 전공의"
         "H대학교병원 응급의학과 전임의",
          ],
       reservable: false
@@ -908,47 +1162,6 @@ const doctors = [
       reservable: false
     }
   ),
-
-
-  /* ===== 신경과 ===== */
-
-  createDoctor(
-    "neurology-01",
-    "박진우",
-    "neurology",
-    ["뇌졸중", "뇌혈관질환", "일과성 허혈발작"],
-    [0, 2],
-    [1, 4]
-  ),
-
-  createDoctor(
-    "neurology-02",
-    "신혜림",
-    "neurology",
-    ["치매", "인지기능장애", "파킨슨병"],
-    [1, 3],
-    [0, 4],
-    {
-      clinics: [
-        { name: "기억장애 클리닉" }
-      ]
-    }
-  ),
-
-  createDoctor(
-    "neurology-03",
-    "오민규",
-    "neurology",
-    ["두통", "어지럼증", "말초신경질환"],
-    [2, 4],
-    [1, 3],
-    {
-      clinics: [
-        { name: "두통 클리닉" }
-      ]
-    }
-  ),
-
 
   /* ===== 안과 ===== */
 
@@ -1015,7 +1228,7 @@ const doctors = [
 
   createDoctor(
     "psychiatry-01",
-    "서지연",
+    "오석주",
     "psychiatry",
     ["우울증", "불안장애", "공황장애"],
     [0, 2, 4],
@@ -1023,7 +1236,18 @@ const doctors = [
     {
       clinics: [
         { name: "기분장애 클리닉" }
-      ]
+      ],
+      education: [
+        "L대학교 의학사",
+        "H대학교 의과대학 의학석사",
+        "H대학교 의과대학 의학박사"
+          ],
+      career: [
+        "L대학교병원 인턴",
+        "H대학교병원 정신건강의학과 전공의",
+        "H대학교병원 정신건강의학과 임상강사",
+        "현 H대학교병원 정신건강의학과 진료교수"
+          ]
     }
   ),
 
@@ -1035,12 +1259,17 @@ const doctors = [
     [1, 3],
     [0, 4],
      {
+        position: "전임의",
+        hidden: false,
         photo: "../images/doctors/kyh.jpg",
-        career: [
+        education: [
         "H대학교 의과대학 의학사",
-        "H대학교 의학박사",
-        "H대학교병원 정신건강의학과 전임의",
-        "현 H대학교병원 정신건강의학과 조교수"
+        "H대학교 의과대학 의학석사"
+            ],
+        career: [
+        "H대학교병원 인턴",
+        "H대학교병원 정신건강의학과 전공의",
+        "현 H대학교병원 정신건강의학과 임상강사"
            ]
      }
   )
