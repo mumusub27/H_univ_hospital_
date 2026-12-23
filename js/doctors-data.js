@@ -825,8 +825,7 @@ const doctors = [
         "Characterization and Predictors of Headache-RelatedDisability among School Children: A Population-BasedStudy.",
         "2019, A compound heterozygous mutation in the FMO3, Korean Journal of Pediatrics",
         "A Case of Hemiparesis after Generalized Tonic-clonic Seizure with Influenza Infection. Korean Epilepsy Congress"
-          ],
-      ]
+          ]
     }
   ),
 
