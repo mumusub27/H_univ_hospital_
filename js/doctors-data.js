@@ -240,7 +240,6 @@ const doctors = [
         "Increased bronchiectasis risk and related risk factors in inflammatory bowel disease: a 10-year Korean national cohort study {2022}",
         "Optimal Diagnostic and Treatment Response Threshold of the Eosinophilic Esophagitis Endoscopic Reference Score: A Single-Center Study of 102 Patients With Eosinophilic Esophagitis {2021}"
           ]
-      ]
     }
   ),
 
@@ -320,7 +319,8 @@ const doctors = [
          ],
       career: [
          "H대학교병원 내과 인턴"
-         ]
+         ],
+      reservable: false
      }
   ),
 
@@ -692,13 +692,13 @@ const doctors = [
         { name: "태아정밀진단클리닉" }
       ],
       education: [
-        "L대학교 의과대학 의학사"
+        "L대학교 의과대학 의학사",
         "H대학교 의과대학 의학석사",
         "H대학교 의과대학 의학박사"
         ],
       career: [
         "L대학교병원 인턴",
-        "H대학교병원 산부인과 전공의"
+        "H대학교병원 산부인과 전공의",
         "H대학교병원 산부인과 임상강사",
         "M Health Fairview Medical Center(Minnesota, USA) 난임 분과 단기연수",
         "K대학교 수원병원 산부인과 진료교수",
@@ -734,7 +734,7 @@ const doctors = [
     "obgyn-03",
     "김하성",
     "obgyn",
-    ["고위험임신", "조선(조기진통, 조기양막파수)", "임신중독증"],
+    ["고위험임신", "조산(조기진통, 조기양막파수)", "임신중독증"],
     [2, 4],
     [1, 3],
      {
@@ -744,7 +744,7 @@ const doctors = [
       ],
       education: [
         "H대학교 의과대학 의학사",
-        "H대학교 의과대학 의학석사"
+        "H대학교 의과대학 의학석사",
         "H대학교 의과대학 의학박사"
             ],
       career: [
@@ -785,7 +785,7 @@ const doctors = [
         "H대학교 의과대학 의학사",
         "H대학교 의학석사"
         ],
-      career: []
+      career: [
         "H대학교병원 소아청소년과 전공의",
         "H대학교병원 소아내분비 전임의",
         "현 H대학교병원 소아청소년과 교수"
@@ -855,7 +855,7 @@ const doctors = [
          ],
       societies: [
         "대한소아청소년과학회 정회원",
-        "대한소아심장학과 정회원"
+        "대한소아심장학회 정회원"
           ],
       papers: [
         "Predictive Scoring System for Spontaneous Closure of Infant Ventricular Septal Defect: The P-VSD Score{2025}",
@@ -964,7 +964,7 @@ const doctors = [
     [1, 4],
     [0, 3],
     {
-        photo: "../images/doctors/.jpg",
+        photo: "../images/doctors/ach.jpg",
         education: [
         "K대학교 의과대학 의학사",
         "G대학교 의과대학 의학석사",
@@ -988,6 +988,7 @@ const doctors = [
          "Suggestion of Follow-Up Period in Nonfunctioning Pituitary Incidentaloma Based on MRI Characteristics, Brain Tumor Research and Treatment",
          "Stent-assisted Coiling vs. Flow Diverter for Treating Blood Blister-like Aneurysms A Proportion Meta-analysis, CLINICAL NEURORADIOLOGY",
          "Seizures after spontaneous intracerebral hemorrhage, J Korean Neurosurg Soc"
+         ]
     }
   ),
   
@@ -1144,7 +1145,7 @@ const doctors = [
         ],
       career: [
         "L대학교병원 인턴",
-        "H대학교병원 응급의학과 전공의"
+        "H대학교병원 응급의학과 전공의",
         "H대학교병원 응급의학과 전임의",
          ],
       reservable: false
