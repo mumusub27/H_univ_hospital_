@@ -87,56 +87,81 @@
     <h2>
      병원 위치
     </h2>
+    <!-- 병원 위치 지도 이미지 -->
+      <img
+        class="guide-map-image"
+        src="../images/directions.jpg"
+        alt="H대학교병원 위치 안내 지도"
+      />
     <p class="guide-address">
      서울특별시 구로구 경인로 430
     </p>
     <p class="guide-address">
      1666-3102
     </p>
-    <div aria-label="지도 이미지 삽입 자리" class="guide-map-placeholder" role="img">
-     <img src="../images/directions.jpg">
-     <strong>
-      MAP IMAGE
-     </strong>
-     <span>
-      지도 캡처 이미지 삽입 영역
-     </span>
-     <span class="guide-small">
-      이 영역을 &lt;img&gt; 태그로 교체하면 됩니다.
-     </span>
-    </div>
    </section>
-   <!-- 콘텐츠 섹션: 대중교통 이용 안내 -->
-   <section class="guide-section">
-    <h2>
-     대중교통 이용 안내
-    </h2>
-    <div class="guide-transit">
-     <div class="guide-transit-card">
-      <h3>
-       지하철
-      </h3>
-      <p class="guide-lead">
-       &middot; 1호선 구일역 2번 출구 : 출구에서 약 150m(도보 약 3분)<br>
-       &middot; 1호선 구로역 2번 출구 : 출구에서 좌회전하여 1km 직진 후, 고척교 건너 좌측 위치(도보 약 20분)<br>
-       &middot; 1호선 개봉역 2번 출구 : 출구에서 200m 직진 후, 우회전하여 650m 직진 후 우측 위치(도보 약 15분)
-      </p>
-     </div>
-     <div class="guide-transit-card">
-      <h3>
-       버스
-      </h3>
-      <p class="guide-lead">
-       동양미래대학, H대학교병원앞(중) 정류장 하차<br>
-       &middot;간선버스 : 600번, 662번, 660번, 160번, N!6번<br>
-       &middot;일반버스 : 88번, 10번, 83번, 510번, 530번<br>
-       &middot;지선버스 : 5626번, 5712번, 6713번, 6515번, 6637번, 6640A번<br>
-       &middot;좌석버스 : 301번, 320번, 520번
-      </p>
-     </div>
+   
+<!-- ===== 대중교통 이용 안내 ===== -->
+<section class="guide-section">
+  <h2>대중교통 이용 안내</h2>
+  <div class="guide-transit">
+   
+    <!-- ===== 지하철 안내 ===== -->
+    <div class="guide-transit-card">
+      <h3>지하철</h3>
+      <ul class="guide-transit-list">
+        <li>
+          <strong>1호선 구일역 2번 출구</strong> :
+          출구에서 약 150m(도보 약 3분)
+        </li>
+        <li>
+          <strong>1호선 구로역 2번 출구</strong> :
+          출구에서 좌회전하여 1km 직진 후,
+          고척교 건너 좌측 위치(도보 약 20분)
+        </li>
+        <li>
+          <strong>1호선 개봉역 2번 출구</strong> :
+          출구에서 200m 직진 후,
+          우회전하여 650m 직진 후
+          우측 위치(도보 약 15분)
+        </li>
+      </ul>
     </div>
-   </section>
-  </main>
+
+    <!-- ===== 버스 안내 ===== -->
+    <div class="guide-transit-card">
+      <h3>버스</h3>
+      <!-- 하차 정류장 -->
+      <p class="guide-lead">
+        <strong>
+          동양미래대학, H대학교병원앞(중) 정류장 하차
+        </strong>
+      </p>
+      <!-- 버스 종류별 노선 -->
+      <ul class="guide-transit-list">
+        <li>
+          <strong>간선버스</strong> :
+          600번, 662번, 660번, 160번, N16번
+        </li>
+        <li>
+          <strong>일반버스</strong> :
+          88번, 10번, 83번, 510번, 530번
+        </li>
+        <li>
+          <strong>지선버스</strong> :
+          5626번, 5712번, 6713번,
+          6515번, 6637번, 6640A번
+        </li>
+        <li>
+          <strong>좌석버스</strong> :
+          301번, 320번, 520번
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+  
   <!-- ===== 공통 푸터 ===== -->
   <footer class="sub-footer">
    <div class="footer-inner">
