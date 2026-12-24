@@ -976,7 +976,7 @@ const doctors = [
         "K대학교 광주병원 신경외과 전공의",
         "K대학교 광주병원 신경외과 전임의",
         "G대학교 사직병원 신경외과 진료교수",
-        "H대학교 대전병원 신경외과 조교수",
+        "E대학교 대전병원 신경외과 조교수",
         "현 H대학교병원 신경외과 조교수"
            ],
         societies: [
@@ -992,6 +992,27 @@ const doctors = [
          ]
     }
   ),
+
+   createDoctor(
+       "neurosurgery-03",
+       "권혁빈",
+       "neurosurgery",
+       [""],
+       [0],
+       [2],
+        {
+         position: "인턴",
+         hidden: true,
+         photo: "../images/doctors/khb.jpg",
+         education: [
+           "H대학교 의과대학 의학사"
+           ],
+         career: [
+           "H대학교병원 신경외과 인턴"
+         ],
+         reservable: false,
+        }
+     ),
   
 
   /* ===== 심장혈관흉부외과 ===== */
@@ -1107,7 +1128,7 @@ const doctors = [
    
     createDoctor(
        "cardiac-surgery-05",
-       "권혁빈",
+       "하현승",
        "cardiac-surgery",
        [""],
        [0],
@@ -1115,7 +1136,7 @@ const doctors = [
         {
          position: "인턴",
          hidden: true,
-         photo: "../images/doctors/khb.jpg",
+         photo: "../images/doctors/hhs.jpg",
          education: [
            "H대학교 의과대학 의학사"
            ],
