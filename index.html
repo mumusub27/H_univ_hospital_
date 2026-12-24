@@ -178,11 +178,16 @@
       <button class="icon-button menu-button" id="menuToggle"
         aria-label="전체 메뉴 열기" aria-expanded="false">☰</button>
     </div>
-  </div>
-
-  <div class="search-panel" id="searchPanel" hidden>
-    <form class="container search-form demo-form">
-      <input type="search" placeholder="진료과, 의료진, 병원 정보 검색" aria-label="통합검색">
+    </div>
+    <div class="search-panel" id="searchPanel" hidden>
+    <form class="container search-form"
+          action="pages/doctors.html"
+          method="get">
+      <input type="search"
+             name="keyword"
+             placeholder="의료진, 진료과, 전문분야 검색"
+             aria-label="의료진 검색"
+             required>
       <button type="submit">검색</button>
     </form>
   </div>
