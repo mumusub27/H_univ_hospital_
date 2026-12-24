@@ -75,5 +75,5 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="article-content"></div>
   `;
 
-  container.querySelector('.article-content').textContent = post.content;
+  container.querySelector('.article-content').innerHTML = post.content;
 });
