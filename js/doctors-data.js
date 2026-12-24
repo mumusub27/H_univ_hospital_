@@ -1112,7 +1112,6 @@ const doctors = [
         photo: "../images/doctors/pch.jpg",
         position: "전임의",
         hidden: false,
-        photo: "",
         education: [
           "H대학교 의과대학 의학사",
           "H대학교 의과대학 의학석사"
