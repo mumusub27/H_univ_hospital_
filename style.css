@@ -11,8 +11,8 @@
   --hero-1:url("images/main-banner-01.jpg");
   --hero-2:url("images/main-banner-02.jpg");
   --hero-3:url("images/main-banner-03.jpg");
-  --hospital-image:url("images/hospital-about.jpg");
-  --facility-image:url("images/hospital-facility.jpg");
+  --hospital-image:url("images/hospital.jpg");
+  --facility-image:url("images/facility.jpg");
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
