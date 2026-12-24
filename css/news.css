@@ -20,7 +20,62 @@
 .page-button.active,.page-button:hover {background:#800020;color:white;border-color:#800020;}
 .article-header{border-top:2px solid #29272c;border-bottom:1px solid #ddd;padding:30px 24px;}
 .article-header h2{font-size:clamp(22px,2.7vw,30px);margin:0;}
-.article-content{padding:55px 25px 80px;white-space:pre-wrap;min-height:260px;line-height:2;border-bottom:1px solid #ddd;overflow-wrap:anywhere;}
+.article-content{padding:55px 25px 80px;white-space:;min-height:260px;line-height:2;border-bottom:1px solid #ddd;overflow-wrap:anywhere;}
 .article-actions{display:flex;justify-content:center;margin-top:35px;}
 .article-back:hover{background:#570018;}
 @media(max-width:650px){.board-search{margin:22px 0 30px;}.board-search input{flex:1;min-width:0;width:auto;}.board-item{grid-template-columns:42px minmax(0,1fr);padding:19px 10px;gap:12px;min-height:100px;}.board-title{font-size:16px;}.board-meta{gap:15px;font-size:12px;}.article-header{padding:23px 10px;}.article-content{padding:35px 10px 60px;}}
+/* ===== 게시물 본문 문단 간격 ===== */
+
+.article-content {
+  white-space: normal;
+  line-height: 1.8;
+}
+
+.article-content p {
+  margin: 0 0 16px;/* ===== 게시물 본문 문단 간격 ===== */
+
+.article-content {
+  white-space: normal;
+  line-height: 1.8;
+}
+
+.article-content p {
+  margin: 0 0 16px; 
+}
+
+.article-content h3 {
+  margin: 24px 0 12px;
+}
+
+.article-content ul,
+.article-content ol {
+  margin: 8px 0 16px;
+  padding-left: 24px;
+}
+
+.article-content li {
+  margin-bottom: 4px;
+}
+
+.article-content > :last-child {
+  margin-bottom: 0;
+}
+}
+
+.article-content h3 {
+  margin: 24px 0 12px;
+}
+
+.article-content ul,
+.article-content ol {
+  margin: 8px 0 16px;
+  padding-left: 24px;
+}
+
+.article-content li {
+  margin-bottom: 4px;
+}
+
+.article-content > :last-child {
+  margin-bottom: 0;
+}
