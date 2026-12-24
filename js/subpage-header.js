@@ -159,7 +159,8 @@ document.addEventListener("DOMContentLoaded", () => {
     logo.href = "../index.html";
     logo.className = "sub-logo";
     logo.innerHTML = `
-      <span class="logo-mark">H<em>+</em></span>
+      <span class="logo-mark">
+      <img src="../images/logo.png" alt="" class="logo-mark">
       <span class="logo-text">
         <strong>H대학교병원</strong>
         <small>H UNIVERSITY HOSPITAL</small>
