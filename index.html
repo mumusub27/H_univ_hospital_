@@ -267,8 +267,14 @@
       <div class="doctor-search">
         <h3>의료진 찾기</h3>
         <p>진료과, 의료진 이름 또는 진료 분야로 검색해 보세요.</p>
-        <form class="doctor-form demo-form">
-          <input type="search" placeholder="의료진 또는 진료과 검색" aria-label="의료진 검색">
+        <form class="doctor-form"
+              action="pages/doctors.html"
+              method="get">
+          <input type="search"
+                 name="keyword"
+                 placeholder="의료진 또는 진료과 검색"
+                 aria-label="의료진 검색"
+                 required>
           <button type="submit">검색</button>
         </form>
       </div>
