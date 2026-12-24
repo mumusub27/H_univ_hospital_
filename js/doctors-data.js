@@ -751,7 +751,7 @@ const doctors = [
         "H대학교병원 인턴",
         "H대학교병원 산부인과 전공의",
         "H대학교병원 산부인과 임상강사",
-        "UC　San　Diego　health　Medical Center(CA,USA)　단기연수",
+        "UC San Diego health Medical Center(CA,USA)　단기연수",
         "H대학교병원 산부인과 조교수",
          ],
       societies: [
