@@ -395,6 +395,7 @@ const doctors = [
     [1, 4],
     [3],
     {
+     photo: "../images/doctors/ksj.jpg",
      education: [
       "H대학교 의과대학 의학사",
       "H대학교 의과대학 의학석사"
@@ -888,6 +889,7 @@ const doctors = [
     [2, 4],
     [1, 3],
     {
+      photo: "../images/doctors/hym.jpg",
       clinics: [
         { name: "두통 클리닉" }
       ],
@@ -1086,6 +1088,7 @@ const doctors = [
        [0],
        [0],
        {
+        photo: "../images/doctors/pch.jpg",
         position: "전임의",
         hidden: false,
         photo: "",
