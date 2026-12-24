@@ -388,7 +388,12 @@ function createDetailProfile(doctor) {
     ) {
       select.value = requestedDepartment;
     }
-
+      // 메인 홈페이지에서 전달된 검색어 자동 입력
+      const requestedKeyword = params.get("keyword");
+      
+      if (requestedKeyword) {
+        search.value = requestedKeyword.trim();
+      }
     function renderDoctors() {
       const keyword = search.value
         .trim()
